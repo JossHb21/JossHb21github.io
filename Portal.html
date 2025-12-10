@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portal de Teléfonos — Sencillo</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:20px;background:#f6f8fb;color:#102a43}
+    header,footer{background:#0b71d0;color:#fff;padding:12px;border-radius:8px}
+    nav a{color:#fff;margin-right:12px;text-decoration:none}
+    .container{max-width:980px;margin:18px auto}
+    .cards{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:#fff;border:1px solid #e1e8f0;padding:12px;border-radius:8px;flex:1 1 300px}
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    th,td{border:1px solid #e1e8f0;padding:8px;text-align:left}
+    th{background:#f0f4f8}
+    ul{padding-left:20px}
+    a.external{color:#1db4be}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portal de Información de Teléfonos</h1>
+    <p>Bienvenido a la pagina web de JOSS :)</p>
+  </header>
+
+  <div class="container">
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#listado">Listado</a>
+      <a href="#comparar">Comparar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="inicio">
+      <h2>Bienvenido</h2>
+      <p>En este portal encontrarás información básica de varios teléfonos populares. 
+      <br>La intención es mostrar cómo organizar contenido con etiquetas de marcado.</p>
+    </section>
+
+    <section id="listado">
+      <h2>Listado de teléfonos</h2>
+      <p>A continuación hay una lista con algunos modelos y enlaces a más detalles:</p>
+      <ul>
+        <li><a href="#iphone" class="external">Apple — iPhone 15 Pro</a></li>
+        <li><a href="#samsung" class="external">Samsung — Galaxy S24 Ultra</a></li>
+        <li><a href="#pixel" class="external">Google — Pixel 8 Pro</a></li>
+      </ul>
+
+      <div class="cards">
+        <article id="iphone" class="card">
+          <h3>iPhone 15 Pro</h3>
+          <p>Fabricante: Apple<br>Pantalla: 6.1" OLED<br>Sistema: iOS</p>
+          <h4>Características</h4>
+          <ul>
+            <li>Cámara triple</li>
+            <li>Chip A17</li>
+            <li>USB-C</li>
+          </ul>
+        </article>
+
+        <article id="samsung" class="card">
+          <h3>Galaxy S24 Ultra</h3>
+          <p>Fabricante: Samsung<br>Pantalla: 6.8" AMOLED<br>Sistema: Android</p>
+          <h4>Características</h4>
+          <ol>
+            <li>Zoom óptico 5x</li>
+            <li>S-Pen (opcional)</li>
+            <li>Batería de larga duración</li>
+          </ol>
+        </article>
+
+        <article id="pixel" class="card">
+          <h3>Pixel 8 Pro</h3>
+          <p>Fabricante: Google<br>Pantalla: 6.7" OLED<br>Sistema: Android puro</p>
+          <h4>Características</h4>
+          <ul>
+            <li>Procesamiento de imágenes avanzado</li>
+            <li>Actualizaciones rápidas de software</li>
+            <li>USB-C</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+<div class="cards">
+        <article id="xiaomi" class="card">
+          <h3>Xiaomi 15 t pro</h3>
+          <p>Fabricante: Xiaomi<br>Pantalla: 6.8" AMOLED<br>Sistema: Android</p>
+          <h4>Características</h4>
+          <ul>
+            <li>Leica VARIO-SUMMILUX 1:1.62-3.0/15-115 ASPH</li>
+            <li>MediaTek Dimensity 9400+</li>
+            <li>USB-C</li>
+          </ul>
+        </article>
+
+    <section id="comparar">
+      <h2>Comparación técnica (resumen)</h2>
+      <p>Tabla simple con puntuaciones ficticias para comparar fotografía, video y batería.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Modelo</th>
+            <th>Foto</th>
+            <th>Video</th>
+            <th>Batería</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>iPhone 15 Pro</td>
+            <td>88</td>
+            <td>86</td>
+            <td>80</td>
+          </tr>
+          <tr>
+            <td>Galaxy S24 Ultra</td>
+            <td>90</td>
+            <td>88</td>
+            <td>85</td>
+          </tr>
+          <tr>
+            <td>Pixel 8 Pro</td>
+            <td>89</td>
+            <td>85</td>
+            <td>82</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Nota: los valores son de ejemplo y solo muestran cómo usar &lt;table&gt; y &lt;tr&gt;.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Si quieres más información o que añada funciones (filtros, búsqueda, o exportar CSV), contáctame:<br>
+      <a href="mailto:b046210@gmail.com">b046210@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025  Portal de Teléfonos.</p>
+      <p>Por el momento es toda la información que podemos brindarte</p>
+    </footer>
+  </div>
+</body>
+</html>
